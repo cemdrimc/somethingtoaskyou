@@ -15,9 +15,9 @@ envelope.addEventListener("click", () => {
     envelope.style.display = "none";
     letter.style.display = "flex";
 
-    setTimeout( () => {
+    setTimeout(() => {
         document.querySelector(".letter-window").classList.add("open");
-    },50);
+    }, 50);
 });
 
 // Logic to move the NO btn
@@ -68,5 +68,7 @@ yesBtn.addEventListener("click", () => {
 
     buttons.style.display = "none";
 
-    finalText.style.display = "block";
+    finalText.style.display = "flex";
+    finalText.style.flexDirection = "column";
+    finalText.style.alignItems = "center";
 });
